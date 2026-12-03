@@ -1,4 +1,4 @@
-mythic_container
+mythic_container==0.7.0rc10
 aiohttp
 pycryptodome
 jinja2

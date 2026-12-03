@@ -52,7 +52,7 @@ class UploadCommand(CommandBase):
         response.DisplayParams = remote_path
 
         file_resp = await SendMythicRPCFileGetContent(
-            MythicRPCFileGetContentMessage(AgentFileId=file_id)
+            MythicRPCFileGetContentMessage(AgentFileID=file_id)
         )
         if not file_resp.Success:
             response.Success = False
