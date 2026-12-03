@@ -33,6 +33,7 @@ class Ariadne(PayloadType):
     semver = "1.0.0"
     supported_os = [SupportedOS.Windows, SupportedOS.Linux]
     wrapper = False
+    wrapped_payloads = []
     note = "Webshell agent supporting PHP, ASPX, ASHX, JSP, JSPX, and Go with SOCKS tunneling and P2P."
     supports_dynamic_loading = True
     c2_profiles = ["ariadne_webshell"]
