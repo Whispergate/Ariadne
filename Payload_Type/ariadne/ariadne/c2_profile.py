@@ -61,5 +61,5 @@ class AriadneC2(C2Profile):
     async def redirect_rules(self, inputMsg: C2GetRedirectorRulesMessage) -> C2GetRedirectorRulesMessageResponse:
         return C2GetRedirectorRulesMessageResponse(Success=True, Message="#Not Implemented")
 
-    async def host_file(self, inputMsg: C2HostFileMessage) -> C2HostFileMessageResponse:
-        return C2HostFileMessageResponse(Success=False, Error="Can't host files through a P2P profile")
+    async def host_file(self, inputMsg: C2HostFilesMessage) -> C2HostFilesMessageResponse:
+        return C2HostFilesMessageResponse(Success=False, Error="Can't host files through a P2P profile")
